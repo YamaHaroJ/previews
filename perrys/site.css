@@ -145,3 +145,9 @@ footer{background:var(--ink);color:#aab6c1;font-size:14.5px;padding:54px 0 26px}
 .gate form{width:min(420px,100%)}
 .gate .err{color:#ffb4a1;font-size:14px;min-height:20px;margin-top:10px;text-align:center}
 @media (max-width:900px){.two{grid-template-columns:1fr}.row{grid-template-columns:1fr}.pagehead{padding:124px 0 48px}}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:0 0 18px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:10px}
+.rev .stars{color:var(--copper);font-size:17px}
+.rev p{margin:0;flex:1}
+.rev .by{font-size:14px;color:var(--mute)}.rev .by a{color:var(--ink);font-weight:700;text-decoration:none}
+@media (max-width:900px){.revs{grid-template-columns:1fr}}
